@@ -20,6 +20,7 @@ export interface ProfileData {
   location: string;
   email: string;
   github: string;
+  cvPdfUrl?: string;
   links: ProfileLink[];
 }
 

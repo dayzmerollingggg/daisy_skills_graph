@@ -1,7 +1,8 @@
-import React, { useCallback, useMemo, useState } from 'react';
-import { Github, Mail } from 'lucide-react';
+import React, { useCallback, useMemo, useRef, useState } from 'react';
+import { Check, Download, Github, Mail } from 'lucide-react';
 import type { CategoryId, HoverPreview, SelectedEntity, ViewMode } from './types/portfolio';
 import { portfolioData } from './utils/portfolioHelpers';
+import { downloadCvPdf } from './utils/generateCvPdf';
 import { SkillsGraph } from './components/SkillsGraph';
 import { ProjectSideCard } from './components/ProjectSideCard';
 import { RecruiterMatrix } from './components/RecruiterMatrix';
@@ -24,6 +25,19 @@ export default function App() {
   const [selectedEntity, setSelectedEntity] = useState<SelectedEntity>(null);
   const [hoverPreview, setHoverPreview] = useState<HoverPreview | null>(null);
   const [sideHoveredSkillId, setSideHoveredSkillId] = useState<string | null>(null);
+  const [cvDownloaded, setCvDownloaded] = useState(false);
+  const cvTimeoutRef = useRef<number | null>(null);
+
+  const handleDownloadCv = useCallback(() => {
+    downloadCvPdf(portfolioData);
+    setCvDownloaded(true);
+    if (cvTimeoutRef.current !== null) {
+      window.clearTimeout(cvTimeoutRef.current);
+    }
+    cvTimeoutRef.current = window.setTimeout(() => {
+      setCvDownloaded(false);
+    }, 1800);
+  }, []);
 
   const activeProject = useMemo(
     () => projects.find((p) => p.id === activeProjectId) ?? projects[0],
@@ -123,8 +137,8 @@ export default function App() {
             })}
           </nav>
 
-          {/* Direct Links */}
-          <div className="hidden md:flex items-center gap-5 text-xs font-medium text-[#4B5563] shrink-0">
+          {/* Direct Links & 1-Click CV Download */}
+          <div className="hidden md:flex items-center gap-4 text-xs font-medium text-[#4B5563] shrink-0">
             <a
               href={profile.github}
               target="_blank"
@@ -134,9 +148,27 @@ export default function App() {
               <Github className="w-3.5 h-3.5" />
               <span>GitHub</span>
             </a>
+            <button
+              type="button"
+              onClick={handleDownloadCv}
+              className="inline-flex items-center gap-1.5 px-2.5 py-1.5 text-xs font-medium text-[#111827] bg-white border border-[#E5E7EB] rounded-md hover:border-[#111827] hover:bg-[#FAFAFA] transition-colors whitespace-nowrap shrink-0"
+              title="Download ATS-friendly PDF resume"
+            >
+              {cvDownloaded ? (
+                <>
+                  <Check className="w-3.5 h-3.5 text-[#059669]" />
+                  <span>CV Downloaded</span>
+                </>
+              ) : (
+                <>
+                  <Download className="w-3.5 h-3.5 text-[#4B5563]" />
+                  <span>Download CV (PDF)</span>
+                </>
+              )}
+            </button>
             <a
               href={`mailto:${profile.email}`}
-              className="inline-flex items-center gap-1.5 hover:text-[#111827] hover:underline underline-offset-4 transition-colors whitespace-nowrap shrink-0"
+              className="hidden xl:inline-flex items-center gap-1.5 hover:text-[#111827] hover:underline underline-offset-4 transition-colors whitespace-nowrap shrink-0"
             >
               <Mail className="w-3.5 h-3.5" />
               <span>{profile.email}</span>
@@ -156,8 +188,8 @@ export default function App() {
               </span>
               <span className="text-[#4B5563]">{profile.researchFocus}</span>
             </p>
-            {/* Mobile contact links */}
-            <div className="flex md:hidden items-center gap-4 text-xs text-[#4B5563] pt-0.5">
+            {/* Mobile contact & CV links */}
+            <div className="flex md:hidden items-center flex-wrap gap-4 text-xs text-[#4B5563] pt-0.5">
               <a
                 href={profile.github}
                 target="_blank"
@@ -167,6 +199,14 @@ export default function App() {
                 <Github className="w-3 h-3" />
                 <span>GitHub</span>
               </a>
+              <button
+                type="button"
+                onClick={handleDownloadCv}
+                className="inline-flex items-center gap-1 text-[#111827] font-medium underline underline-offset-2"
+              >
+                {cvDownloaded ? <Check className="w-3 h-3 text-[#059669]" /> : <Download className="w-3 h-3" />}
+                <span>{cvDownloaded ? 'CV Downloaded' : 'Download CV (PDF)'}</span>
+              </button>
               <a
                 href={`mailto:${profile.email}`}
                 className="inline-flex items-center gap-1 hover:text-[#111827] underline underline-offset-2"
