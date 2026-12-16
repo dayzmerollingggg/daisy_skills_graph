@@ -1,0 +1,474 @@
+{
+  "profile": {
+    "name": "Daisy Gan",
+    "bio": "M.S. Applied Cognition & Neuroscience @ UT Dallas | Computational Neuroscience, AR/HCI & Machine Learning",
+    "affiliation": "M.S. Applied Cognition & Neuroscience @ UT Dallas",
+    "researchFocus": "Computational Neuroscience, AR/HCI & Machine Learning",
+    "location": "Richardson / Dallas, TX",
+    "email": "daisy.t.gan1@gmail.com",
+    "github": "https://github.com/dayzmerollingggg",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/dayzmerollingggg",
+        "type": "github"
+      },
+      {
+        "label": "daisy.t.gan1@gmail.com",
+        "url": "mailto:daisy.t.gan1@gmail.com",
+        "type": "email"
+      }
+    ]
+  },
+  "categories": [
+    {
+      "id": "coding-engineering",
+      "label": "Coding & Engineering",
+      "shortLabel": "Engineering",
+      "color": "#2563EB",
+      "tint": "#EFF6FF",
+      "description": "Languages, real-time ML inference systems, spatial computing, databases, and HPC workflows."
+    },
+    {
+      "id": "neuroimaging-research",
+      "label": "Neuroimaging & Research",
+      "shortLabel": "Neuro & Research",
+      "color": "#059669",
+      "tint": "#ECFDF5",
+      "description": "fMRI preprocessing, neural encoding models, machine learning classification, and academic publishing."
+    },
+    {
+      "id": "hardware-physiological",
+      "label": "Hardware & Physiological",
+      "shortLabel": "Hardware & Bio",
+      "color": "#D97706",
+      "tint": "#FFFBEB",
+      "description": "Augmented reality eye-tracking headsets and wearable EEG neural sensing instrumentation."
+    },
+    {
+      "id": "leadership-soft-skills",
+      "label": "Leadership & Soft Skills",
+      "shortLabel": "Leadership",
+      "color": "#7C3AED",
+      "tint": "#F5F3FF",
+      "description": "Research mentorship, campus operations, logistics management, judging, and quantitative instruction."
+    }
+  ],
+  "projects": [
+    {
+      "id": "coco-neuro",
+      "title": "Dynamic Stimuli & fMRI Neuro-Computational Modeling",
+      "shortTitle": "CoCo-Neuro fMRI",
+      "dates": "2025–Present",
+      "organization": "CoCo-Neuro Lab, UTD",
+      "role": "Graduate Researcher & Annotator Lead",
+      "summary": "Extracted low-level audiovisual features (HSV color, motion energy, audio amplitude/pitch) and high-level visual features via ALEXNet DCNN. Preprocessed fMRI data (Sherlock & Game of Thrones OpenNeuro datasets) using fMRIPrep and structured GLM regressors for event boundary and vicarious pain analysis. Led 4 undergrad annotators in Summer 2026.",
+      "outcomes": [
+        "Built multimodal feature extraction pipelines covering HSV color, motion energy, audio amplitude/pitch, and ALEXNet DCNN visual representations.",
+        "Preprocessed Sherlock & Game of Thrones OpenNeuro fMRI datasets using fMRIPrep on SLURM HPC clusters.",
+        "Structured General Linear Model (GLM) regressors to analyze event boundaries and vicarious pain responses.",
+        "Led and mentored a team of 4 undergraduate annotators during Summer 2026."
+      ],
+      "links": [
+        {
+          "label": "GitHub Profile",
+          "url": "https://github.com/dayzmerollingggg"
+        }
+      ]
+    },
+    {
+      "id": "hci-ar",
+      "title": "Gaze-Driven Cognitive Load-Aware AR Interface",
+      "shortTitle": "Cognitive Load AR",
+      "dates": "2023–Present",
+      "organization": "HCI Lab, UTD",
+      "role": "Researcher & AR/ML Systems Engineer",
+      "summary": "Trained XGBoost models to classify eye-gaze sequences by cognitive load. Built Unity C# optimization algorithms on Magic Leap 2 AR headset with FastAPI communication to dynamically adjust UI notification placement based on cognitive load and visual saliency. Resulted in publications at ETRA 2026 (conditionally accepted) and IEEE VR 2027 (under review).",
+      "outcomes": [
+        "Trained XGBoost sequence classifiers to infer real-time cognitive load directly from eye-gaze streams.",
+        "Implemented Unity C# optimization algorithms on Magic Leap 2 coupled with a FastAPI inference bridge.",
+        "Dynamically optimized AR notification placement according to real-time cognitive load and visual saliency.",
+        "Authored peer-reviewed research accepted conditionally at ETRA 2026 and under review at IEEE VR 2027."
+      ],
+      "publications": [
+        {
+          "title": "Gaze-Driven Adaptive AR Interface Optimization",
+          "venue": "IEEE VR 2027",
+          "role": "First Author",
+          "status": "Under Review",
+          "year": "2027"
+        },
+        {
+          "title": "Eye-Gaze Cognitive Load Classification for Augmented Reality",
+          "venue": "ACM ETRA 2026",
+          "role": "Co-Author",
+          "status": "Conditionally Accepted",
+          "year": "2026"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub Profile",
+          "url": "https://github.com/dayzmerollingggg"
+        }
+      ]
+    },
+    {
+      "id": "mxr-vr",
+      "title": "Virtual Reality Memory & EEG Assessment Environment",
+      "shortTitle": "VR Memory & EEG",
+      "dates": "2022–2023",
+      "organization": "Mixed Realities Lab, UTD",
+      "role": "Undergraduate Research Assistant",
+      "summary": "Built a virtual grocery store simulation in Unity C# backed by an SQL database. Ran 20 participant memory/mental test sessions and processed Emotiv EEG brainwave signals in Excel.",
+      "outcomes": [
+        "Engineered an interactive virtual grocery store environment in Unity C# connected to an SQL telemetry database.",
+        "Administered 20 human-subject memory and mental assessment sessions in VR.",
+        "Recorded and processed Emotiv EEG brainwave signals in Excel alongside behavioral performance metrics."
+      ],
+      "links": [
+        {
+          "label": "GitHub Profile",
+          "url": "https://github.com/dayzmerollingggg"
+        }
+      ]
+    },
+    {
+      "id": "leadership-ops",
+      "title": "Campus Leadership, Hackathon Judging & Operations",
+      "shortTitle": "Leadership & Ops",
+      "dates": "2023–2026",
+      "organization": "UTD & Plano",
+      "role": "President, Operations Coordinator, Judge & Math Tutor",
+      "summary": "President of UTD Womxn's Ultimate Frisbee Club; Operations & Logistics Student Coordinator at UTD Comet Cupboard (managing food bank intake & data infrastructure); Design Track Judge at HackUTD 2024; Marketing Coordinator for UTD WeHack; Mathematics Tutor (Calculus 2 & Linear Algebra).",
+      "outcomes": [
+        "Served as President of the UTD Womxn's Ultimate Frisbee Club, coordinating practices, rosters, and UREC operations.",
+        "Managed food bank intake, inventory logistics, and data infrastructure as Operations & Logistics Student Coordinator at UTD Comet Cupboard with the North Texas Food Bank.",
+        "Evaluated student product and UX submissions as Design Track Judge at HackUTD 2024 and coordinated outreach for UTD WeHack.",
+        "Tutored university students in Calculus 2 and Linear Algebra at the UNT Math Lab."
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "python",
+      "name": "Python",
+      "categoryId": "coding-engineering",
+      "summary": "Primary scientific computing, deep learning feature extraction, and machine learning backend language.",
+      "applications": [
+        {
+          "projectId": "coco-neuro",
+          "context": "Audiovisual feature extraction (HSV color, motion energy, audio amplitude/pitch) & ALEXNet visual encoding"
+        },
+        {
+          "projectId": "hci-ar",
+          "context": "XGBoost eye-gaze cognitive load modeling & FastAPI inference server"
+        }
+      ]
+    },
+    {
+      "id": "csharp-unity",
+      "name": "C# / Unity",
+      "categoryId": "coding-engineering",
+      "summary": "Real-time 3D spatial computing, XR simulation environments, and adaptive interface optimization.",
+      "applications": [
+        {
+          "projectId": "hci-ar",
+          "context": "Magic Leap 2 AR optimization algorithms for adaptive UI notification placement"
+        },
+        {
+          "projectId": "mxr-vr",
+          "context": "Virtual grocery store VR simulation environment & experimental task logic"
+        }
+      ]
+    },
+    {
+      "id": "c-cpp",
+      "name": "C/C++",
+      "categoryId": "coding-engineering",
+      "summary": "Systems programming foundations supporting real-time XR performance and scientific computing coursework.",
+      "applications": [
+        {
+          "projectId": "hci-ar",
+          "context": "Systems foundations & low-latency performance coursework"
+        },
+        {
+          "projectId": "mxr-vr",
+          "context": "Systems & coursework applied to VR simulation architecture"
+        }
+      ]
+    },
+    {
+      "id": "matlab",
+      "name": "MATLAB",
+      "categoryId": "coding-engineering",
+      "summary": "Signal processing and quantitative computational analysis for neuroscience and sleep datasets.",
+      "applications": [
+        {
+          "projectId": "coco-neuro",
+          "context": "Brain sciences & sleep data analysis workflows"
+        }
+      ]
+    },
+    {
+      "id": "r-rstudio",
+      "name": "R / RStudio",
+      "categoryId": "coding-engineering",
+      "summary": "Statistical modeling, hypothesis testing, and behavioral data visualization.",
+      "applications": [
+        {
+          "projectId": "coco-neuro",
+          "context": "Statistical modeling for fMRI regressor and behavioral analysis"
+        },
+        {
+          "projectId": "mxr-vr",
+          "context": "Statistical modeling of participant memory assessment scores"
+        }
+      ]
+    },
+    {
+      "id": "fastapi",
+      "name": "FastAPI",
+      "categoryId": "coding-engineering",
+      "summary": "High-throughput Python API service connecting wearable XR hardware to live ML inference models.",
+      "applications": [
+        {
+          "projectId": "hci-ar",
+          "context": "Real-time ML inference bridge communicating gaze predictions to Magic Leap 2"
+        }
+      ]
+    },
+    {
+      "id": "django",
+      "name": "Django",
+      "categoryId": "coding-engineering",
+      "summary": "Structured web tooling and database-backed administrative applications.",
+      "applications": [
+        {
+          "projectId": "leadership-ops",
+          "context": "Web tooling supporting campus operational & data infrastructure"
+        }
+      ]
+    },
+    {
+      "id": "sql",
+      "name": "SQL",
+      "categoryId": "coding-engineering",
+      "summary": "Relational schema design and querying for experimental participant telemetry.",
+      "applications": [
+        {
+          "projectId": "mxr-vr",
+          "context": "Participant telemetry database backing the virtual grocery store simulation"
+        }
+      ]
+    },
+    {
+      "id": "git-github",
+      "name": "Git / GitHub",
+      "categoryId": "coding-engineering",
+      "summary": "Collaborative version control and reproducible research software management across lab teams.",
+      "applications": [
+        {
+          "projectId": "coco-neuro",
+          "context": "Version control for neuroimaging and feature extraction pipelines"
+        },
+        {
+          "projectId": "hci-ar",
+          "context": "Version control for Unity AR client and ML backend repositories"
+        },
+        {
+          "projectId": "mxr-vr",
+          "context": "Version control for VR grocery store Unity codebase"
+        }
+      ]
+    },
+    {
+      "id": "slurm-hpc",
+      "name": "SLURM / HPC",
+      "categoryId": "coding-engineering",
+      "summary": "High-performance computing job scheduling for large-scale neuroimaging pipelines.",
+      "applications": [
+        {
+          "projectId": "coco-neuro",
+          "context": "Cluster neuroimaging jobs for OpenNeuro dataset preprocessing"
+        }
+      ]
+    },
+    {
+      "id": "fmriprep",
+      "name": "fMRIPrep",
+      "categoryId": "neuroimaging-research",
+      "summary": "Standardized, reproducible anatomical and functional MRI preprocessing pipeline.",
+      "applications": [
+        {
+          "projectId": "coco-neuro",
+          "context": "OpenNeuro fMRI preprocessing for Sherlock & Game of Thrones datasets"
+        }
+      ]
+    },
+    {
+      "id": "glm",
+      "name": "General Linear Models / GLM",
+      "categoryId": "neuroimaging-research",
+      "summary": "Neuro-computational modeling mapping dynamic stimulus regressors onto BOLD neural responses.",
+      "applications": [
+        {
+          "projectId": "coco-neuro",
+          "context": "Structured GLM regressors for event boundary & vicarious pain analysis"
+        }
+      ]
+    },
+    {
+      "id": "alexnet-dcnn",
+      "name": "ALEXNet / DCNN",
+      "categoryId": "neuroimaging-research",
+      "summary": "Deep convolutional neural network representations for naturalistic visual encoding.",
+      "applications": [
+        {
+          "projectId": "coco-neuro",
+          "context": "High-level visual feature extraction from naturalistic movie stimuli"
+        }
+      ]
+    },
+    {
+      "id": "xgboost",
+      "name": "XGBoost",
+      "categoryId": "neuroimaging-research",
+      "summary": "Gradient-boosted decision trees tuned for physiological and behavioral time-series classification.",
+      "applications": [
+        {
+          "projectId": "hci-ar",
+          "context": "Eye-gaze sequence classification by cognitive load level"
+        }
+      ]
+    },
+    {
+      "id": "psychopy-psytoolkit",
+      "name": "PsychoPy & PsyToolkit",
+      "categoryId": "neuroimaging-research",
+      "summary": "Psychophysics and cognitive experiment design platforms for controlled behavioral studies.",
+      "applications": [
+        {
+          "projectId": "mxr-vr",
+          "context": "Behavioral experiment design for memory and cognitive testing"
+        }
+      ]
+    },
+    {
+      "id": "experimental-study-design",
+      "name": "Experimental Study Design",
+      "categoryId": "neuroimaging-research",
+      "summary": "End-to-end human-subjects protocol design, counterbalancing, and empirical validation.",
+      "applications": [
+        {
+          "projectId": "hci-ar",
+          "context": "AR adaptive notification validation user study design"
+        },
+        {
+          "projectId": "mxr-vr",
+          "context": "20-subject VR memory & mental assessment study execution"
+        }
+      ]
+    },
+    {
+      "id": "academic-paper-writing",
+      "name": "Academic Paper Writing",
+      "categoryId": "neuroimaging-research",
+      "summary": "Peer-reviewed manuscript preparation, statistical reporting, and revision cycles for top HCI/VR venues.",
+      "applications": [
+        {
+          "projectId": "hci-ar",
+          "context": "First-author IEEE VR 2027 (under review) & co-author ETRA 2026 (conditionally accepted)"
+        }
+      ]
+    },
+    {
+      "id": "magic-leap-2",
+      "name": "Magic Leap 2",
+      "categoryId": "hardware-physiological",
+      "summary": "Optical see-through augmented reality headset development with integrated eye-tracking sensors.",
+      "applications": [
+        {
+          "projectId": "hci-ar",
+          "context": "AR eye-tracking acquisition & real-time adaptive UI notification placement"
+        }
+      ]
+    },
+    {
+      "id": "emotiv-eeg",
+      "name": "Emotiv EEG",
+      "categoryId": "hardware-physiological",
+      "summary": "Wearable electroencephalography setup, signal acquisition, and post-session analysis.",
+      "applications": [
+        {
+          "projectId": "mxr-vr",
+          "context": "Neural brainwave signal acquisition and Excel processing during VR sessions"
+        }
+      ]
+    },
+    {
+      "id": "muse-2",
+      "name": "Muse 2",
+      "categoryId": "hardware-physiological",
+      "summary": "Multi-sensor physiological headband instrumentation for portable EEG sensing.",
+      "applications": [
+        {
+          "projectId": "coco-neuro",
+          "context": "Physiological EEG sensing in cognitive neuroscience workflows"
+        }
+      ]
+    },
+    {
+      "id": "team-leadership-mentoring",
+      "name": "Team Leadership & Mentoring",
+      "categoryId": "leadership-soft-skills",
+      "summary": "Directing undergraduate research teams and leading student athletics organizations.",
+      "applications": [
+        {
+          "projectId": "coco-neuro",
+          "context": "Supervised 4 undergraduate annotators during Summer 2026"
+        },
+        {
+          "projectId": "leadership-ops",
+          "context": "President of UTD Womxn's Ultimate Frisbee Club"
+        }
+      ]
+    },
+    {
+      "id": "logistics-operations",
+      "name": "Logistics & Operations",
+      "categoryId": "leadership-soft-skills",
+      "summary": "High-volume supply chain coordination, intake workflows, and operational data stewardship.",
+      "applications": [
+        {
+          "projectId": "leadership-ops",
+          "context": "Operations & Logistics Student Coordinator at UTD Comet Cupboard & North Texas Food Bank"
+        }
+      ]
+    },
+    {
+      "id": "cross-functional-communication",
+      "name": "Cross-Functional Communication",
+      "categoryId": "leadership-soft-skills",
+      "summary": "Coordinating across university departments, hackathon teams, and community partners.",
+      "applications": [
+        {
+          "projectId": "leadership-ops",
+          "context": "UREC liaison, HackUTD 2024 Design Track judging, WeHack marketing & community outreach"
+        }
+      ]
+    },
+    {
+      "id": "quantitative-tutoring",
+      "name": "Quantitative Tutoring",
+      "categoryId": "leadership-soft-skills",
+      "summary": "One-on-one mathematical instruction emphasizing intuition, rigor, and problem-solving clarity.",
+      "applications": [
+        {
+          "projectId": "leadership-ops",
+          "context": "UNT Math Lab tutoring for Calculus 2 & Linear Algebra"
+        }
+      ]
+    }
+  ]
+}
